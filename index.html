@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pernikahan Suci & Janwar</title>
+    <!-- Tailwind CSS untuk styling cepat dan responsif -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Google untuk estetika Jawa dan Modern -->
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --jawa-gold: #c5a059;
+            --jawa-dark: #2c1810;
+            --jawa-bg: #fdfaf5;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--jawa-bg);
+            color: var(--jawa-dark);
+            overflow-x: hidden;
+        }
+
+        .font-accent { font-family: 'Great Vibes', cursive; }
+        .font-title { font-family: 'Cinzel', serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+
+        /* Latar belakang hero dengan nuansa elegan */
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=1974&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .pattern-bg {
+            background-image: url("https://www.transparenttextures.com/patterns/batik-fractal.png");
+            opacity: 0.05;
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 1.2s ease-out;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .countdown-item {
+            background: rgba(44, 24, 16, 0.85);
+            backdrop-filter: blur(8px);
+            border: 1px solid var(--jawa-gold);
+            min-width: 75px;
+        }
+
+        .btn-gold {
+            background-color: var(--jawa-gold);
+            color: white;
+            padding: 0.75rem 2rem;
+            border-radius: 9999px;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            font-size: 0.875rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+        }
+
+        .btn-gold:hover {
+            background-color: #a38345;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cover Section -->
+    <section class="hero-bg text-center text-white relative">
+        <div class="z-10 px-4">
+            <p class="font-accent text-3xl md:text-4xl mb-4 text-[#e5c17b]">The Wedding of</p>
+            <h1 class="font-title text-5xl md:text-8xl mb-6 tracking-widest uppercase">Suci & Janwar</h1>
+            <p class="font-serif italic text-xl md:text-2xl mb-12">Jum'at, 18 September 2026</p>
+            <div class="animate-bounce">
+                <a href="#welcome" class="btn-gold">Buka Undangan</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Welcome & Profil Mempelai -->
+    <section id="welcome" class="py-24 px-6 relative overflow-hidden text-center bg-white">
+        <div class="pattern-bg"></div>
+        <div class="max-w-4xl mx-auto relative z-10 fade-in">
+            <img src="https://img.icons8.com/color/96/wayang.png" alt="Wayang Gunungan" class="mx-auto mb-8 w-24 opacity-80">
+            <h2 class="font-accent text-5xl text-[#c5a059] mb-8">Assalamu’alaikum Wr. Wb.</h2>
+            <p class="mb-12 leading-relaxed text-gray-700 italic font-serif text-lg">
+                "Maha Suci Allah yang telah menciptakan mahluk-Nya berpasang-pasangan. 
+                Ya Allah perkenankanlah kami merangkaikan kasih sayang yang Kau ciptakan 
+                dalam ikatan pernikahan putra-putri kami."
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-16 md:gap-24 mt-20">
+                <div class="fade-in">
+                    <h3 class="font-title text-3xl text-[#c5a059] mb-3">Suci Rahmawati</h3>
+                    <div class="h-0.5 w-16 bg-[#c5a059] mx-auto mb-4"></div>
+                    <p class="text-gray-600">Putri dari</p>
+                    <p class="font-semibold">Bapak Heri Nursio & Ibu Dewi Musyarofah</p>
+                </div>
+                
+                <div class="font-accent text-6xl text-[#c5a059]">&</div>
+
+                <div class="fade-in">
+                    <h3 class="font-title text-3xl text-[#c5a059] mb-3">Janwar Febriyanto</h3>
+                    <div class="h-0.5 w-16 bg-[#c5a059] mx-auto mb-4"></div>
+                    <p class="text-gray-600">Putra dari</p>
+                    <p class="font-semibold">Bapak Suwari & Ibu Ponitri</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event & Countdown -->
+    <section class="py-24 bg-[#2c1810] text-[#fdfaf5] relative">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <h2 class="font-title text-4xl mb-16 border-b-2 border-[#c5a059] pb-4 inline-block tracking-widest">Wektu saha Papan</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <!-- Akad -->
+                <div class="p-10 border-2 border-[#c5a059] rounded-2xl bg-black/20 fade-in">
+                    <h3 class="font-accent text-5xl mb-6 text-[#c5a059]">Akad Nikah</h3>
+                    <div class="space-y-4">
+                        <p class="font-bold text-2xl">08.00 WIB - Selesai</p>
+                        <p class="text-lg">Jum'at, 18 September 2026</p>
+                        <div class="h-px w-20 bg-[#c5a059] mx-auto my-4"></div>
+                        <p class="text-sm md:text-base leading-relaxed opacity-90">
+                            Kediaman Mempelai Wanita<br>
+                            Dusun Siluman Desa Bades Kec. Pasirian
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Resepsi -->
+                <div class="p-10 border-2 border-[#c5a059] rounded-2xl bg-black/20 fade-in">
+                    <h3 class="font-accent text-5xl mb-6 text-[#c5a059]">Resepsi</h3>
+                    <div class="space-y-4">
+                        <p class="font-bold text-2xl">10.00 WIB - Selesai</p>
+                        <p class="text-lg">Jum'at, 18 September 2026</p>
+                        <div class="h-px w-20 bg-[#c5a059] mx-auto my-4"></div>
+                        <p class="text-sm md:text-base leading-relaxed opacity-90">
+                            Kediaman Mempelai Wanita<br>
+                            Dusun Siluman Desa Bades Kec. Pasirian
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="mt-24 fade-in">
+                <p class="font-serif italic text-xl mb-8 tracking-wide">Menghitung Hari Bahagia</p>
+                <div id="countdown" class="flex justify-center flex-wrap gap-4 md:gap-8">
+                    <div class="countdown-item p-6 rounded-xl shadow-xl">
+                        <span id="days" class="block text-3xl md:text-4xl font-bold text-[#c5a059]">00</span>
+                        <span class="text-xs uppercase tracking-widest opacity-70">Hari</span>
+                    </div>
+                    <div class="countdown-item p-6 rounded-xl shadow-xl">
+                        <span id="hours" class="block text-3xl md:text-4xl font-bold text-[#c5a059]">00</span>
+                        <span class="text-xs uppercase tracking-widest opacity-70">Jam</span>
+                    </div>
+                    <div class="countdown-item p-6 rounded-xl shadow-xl">
+                        <span id="minutes" class="block text-3xl md:text-4xl font-bold text-[#c5a059]">00</span>
+                        <span class="text-xs uppercase tracking-widest opacity-70">Menit</span>
+                    </div>
+                    <div class="countdown-item p-6 rounded-xl shadow-xl">
+                        <span id="seconds" class="block text-3xl md:text-4xl font-bold text-[#c5a059]">00</span>
+                        <span class="text-xs uppercase tracking-widest opacity-70">Detik</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="font-accent text-6xl text-[#c5a059] mb-4">Galeri Momen</h2>
+                <p class="text-gray-500 font-serif">Kisah perjalanan cinta kami</p>
+                <div class="h-1 w-24 bg-[#c5a059] mx-auto mt-4"></div>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="aspect-[4/5] bg-gray-200 overflow-hidden rounded-2xl shadow-lg fade-in">
+                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover hover:scale-110 transition duration-700" alt="Foto Prewedding 1">
+                </div>
+                <div class="aspect-[4/5] bg-gray-200 overflow-hidden rounded-2xl shadow-lg fade-in" style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover hover:scale-110 transition duration-700" alt="Foto Prewedding 2">
+                </div>
+                <div class="aspect-[4/5] bg-gray-200 overflow-hidden rounded-2xl shadow-lg fade-in" style="transition-delay: 0.4s;">
+                    <img src="https://images.unsplash.com/photo-1519225495810-75123122152b?q=80&w=1000&auto=format&fit=crop" class="w-full h-full object-cover hover:scale-110 transition duration-700" alt="Foto Prewedding 3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-20 bg-[#fdfaf5] text-center border-t border-gray-200">
+        <div class="fade-in max-w-2xl mx-auto px-6">
+            <h2 class="font-accent text-4xl text-[#c5a059] mb-6">Matur Nuwun</h2>
+            <p class="text-gray-600 italic font-serif leading-relaxed mb-10">
+                Kehadiran dan doa restu Bapak/Ibu/Saudara/i sekalian merupakan anugerah yang sangat berarti bagi kami.
+            </p>
+            <p class="text-sm text-gray-400 uppercase tracking-[0.3em] mb-4">Kami yang berbahagia</p>
+            <div class="font-title text-2xl tracking-widest text-[#c5a059]">SUCI & JANWAR</div>
+        </div>
+    </footer>
+
+    <script>
+        // Logika Countdown (Target: 18 September 2026)
+        const targetDate = new Date("September 18, 2026 08:00:00").getTime();
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = targetDate - now;
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Update elemen DOM
+            const daysEl = document.getElementById("days");
+            const hoursEl = document.getElementById("hours");
+            const minsEl = document.getElementById("minutes");
+            const secsEl = document.getElementById("seconds");
+
+            if(daysEl) daysEl.innerText = days.toString().padStart(2, '0');
+            if(hoursEl) hoursEl.innerText = hours.toString().padStart(2, '0');
+            if(minsEl) minsEl.innerText = minutes.toString().padStart(2, '0');
+            if(secsEl) secsEl.innerText = seconds.toString().padStart(2, '0');
+
+            if (distance < 0) {
+                clearInterval(countdownInterval);
+                const countdownBox = document.getElementById("countdown");
+                if(countdownBox) countdownBox.innerHTML = "<p class='text-2xl font-serif italic text-[#c5a059]'>Acara Sedang Berlangsung!</p>";
+            }
+        }
+
+        const countdownInterval = setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // Intersection Observer untuk Animasi Muncul Saat Scroll
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
